@@ -1,0 +1,12 @@
+{
+  "name": "quickbite-food-delivery",
+  "version": "1.1.0",
+  "description": "Simple full-stack food delivery website with Node.js + SQLite database backend and vanilla HTML/CSS/JS frontend",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

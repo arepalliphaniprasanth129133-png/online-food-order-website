@@ -1,0 +1,112 @@
+[
+  {
+    "id": "burger-classic",
+    "name": "Classic Smash Burger",
+    "category": "Burgers",
+    "price": 10.99,
+    "prepTime": "15-20 min",
+    "rating": 4.8,
+    "tag": "Popular",
+    "description": "Double seared beef patty, aged cheddar, crisp lettuce, pickles, and house burger sauce on a toasted brioche bun.",
+    "accent": "#e85d04"
+  },
+  {
+    "id": "burger-spicy-chicken",
+    "name": "Crispy Nashville Chicken",
+    "category": "Burgers",
+    "price": 11.49,
+    "prepTime": "15-20 min",
+    "rating": 4.7,
+    "tag": "Spicy",
+    "description": "Buttermilk fried chicken thigh glazed with smoky chili oil, tangy slaw, and dill pickles.",
+    "accent": "#d00000"
+  },
+  {
+    "id": "pizza-margherita",
+    "name": "Wood-Fired Margherita",
+    "category": "Pizza",
+    "price": 14.50,
+    "prepTime": "20-25 min",
+    "rating": 4.9,
+    "tag": "Chef's Pick",
+    "description": "San Marzano tomato sauce, fresh fior di latte mozzarella, sweet basil leaves, and extra virgin olive oil.",
+    "accent": "#dc2f02"
+  },
+  {
+    "id": "pizza-pepperoni",
+    "name": "Hot Honey Pepperoni",
+    "category": "Pizza",
+    "price": 16.00,
+    "prepTime": "20-25 min",
+    "rating": 4.8,
+    "tag": "Best Seller",
+    "description": "Crispy cupped pepperoni, mozzarella blend, oregano, and a drizzle of wildflower chili honey.",
+    "accent": "#9d0208"
+  },
+  {
+    "id": "bowl-teriyaki",
+    "name": "Grilled Teriyaki Bowl",
+    "category": "Bowls",
+    "price": 13.25,
+    "prepTime": "15-20 min",
+    "rating": 4.6,
+    "tag": "Healthy",
+    "description": "Chargrilled glazed chicken over steamed jasmine rice, edamame, avocado, pickled ginger, and sesame seeds.",
+    "accent": "#2d6a4f"
+  },
+  {
+    "id": "bowl-falafel",
+    "name": "Mediterranean Falafel Bowl",
+    "category": "Bowls",
+    "price": 12.25,
+    "prepTime": "12-18 min",
+    "rating": 4.7,
+    "tag": "Vegan",
+    "description": "Herb-crusted crispy falafel, lemon-garlic hummus, cucumber tomato salad, quinoa, and tahini drizzle.",
+    "accent": "#40916c"
+  },
+  {
+    "id": "drink-mango-lassi",
+    "name": "Alphonso Mango Smoothie",
+    "category": "Drinks",
+    "price": 4.99,
+    "prepTime": "5 min",
+    "rating": 4.9,
+    "tag": "Chilled",
+    "description": "Ripe Alphonso mango blended with creamy yogurt and a hint of cardamom.",
+    "accent": "#f48c06"
+  },
+  {
+    "id": "drink-iced-latte",
+    "name": "Iced Caramel Cold Brew",
+    "category": "Drinks",
+    "price": 4.50,
+    "prepTime": "5 min",
+    "rating": 4.6,
+    "tag": "Fresh",
+    "description": "Slow-steeped single-origin cold brew poured over ice with oat milk and salted caramel.",
+    "accent": "#7f4f24"
+  },
+  {
+    "id": "dessert-brownie",
+    "name": "Warm Fudge Brownie",
+    "category": "Desserts",
+    "price": 6.25,
+    "prepTime": "10 min",
+    "rating": 4.9,
+    "tag": "Sweet",
+    "description": "Dark chocolate ganache brownie served warm with flaky sea salt.",
+    "accent": "#582f0e"
+  },
+  {
+    "id": "dessert-tiramisu",
+    "name": "Classic Espresso Tiramisu",
+    "category": "Desserts",
+    "price": 6.99,
+    "prepTime": "8 min",
+    "rating": 4.8,
+    "tag": "Sweet",
+    "description": "Espresso-soaked savoiardi layered with whipped mascarpone cream and Dutch cocoa.",
+    "accent": "#6f4e37"
+  }
+]

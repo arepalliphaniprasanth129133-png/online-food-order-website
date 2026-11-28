@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickBite — Track Your Orders</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">QB</span>
+        <span>QuickBite</span>
+      </a>
+
+      <nav class="nav-actions">
+        <a href="/" class="nav-link">Back to Menu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container orders-page">
+    <section class="orders-header">
+      <div>
+        <h1>Order Tracking</h1>
+        <p>Check live preparation status or search by your Order ID. <span id="dbStatus" class="status-pill delivered" style="margin-left: 8px;">Checking DB...</span></p>
+      </div>
+      <form id="lookupForm" class="lookup-form">
+        <input id="lookupInput" type="search" placeholder="Filter by Order ID (e.g. QB-...)" aria-label="Filter by Order ID" />
+        <button type="button" id="refreshOrdersBtn" class="secondary-btn">Refresh</button>
+      </form>
+    </section>
+
+    <section id="ordersList" class="orders-list" aria-live="polite"></section>
+  </main>
+
+  <script src="orders.js"></script>
+</body>
+</html>
